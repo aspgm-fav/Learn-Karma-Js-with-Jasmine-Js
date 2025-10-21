@@ -1,5 +1,5 @@
 // Karma configuration
-// Generated on Mon Oct 14 2019 17:04:41 GMT+0700 (Indochina Time)
+// Generated on Tue Oct 21 2025 15:25:23 GMT+0700 (Western Indonesia Time)
 
 module.exports = function(config) {
   config.set({
@@ -9,15 +9,12 @@ module.exports = function(config) {
 
 
     // frameworks to use
-    // available frameworks: https://npmjs.org/browse/keyword/karma-adapter
+    // available frameworks: https://www.npmjs.com/search?q=keywords:karma-adapter
     frameworks: ['jasmine'],
 
 
     // list of files / patterns to load in the browser
     files: [
-      '*.js',
-      'test/**/*.js',
-      'test/**/*.js'
     ],
 
 
@@ -27,14 +24,14 @@ module.exports = function(config) {
 
 
     // preprocess matching files before serving them to the browser
-    // available preprocessors: https://npmjs.org/browse/keyword/karma-preprocessor
+    // available preprocessors: https://www.npmjs.com/search?q=keywords:karma-preprocessor
     preprocessors: {
     },
 
 
     // test results reporter to use
     // possible values: 'dots', 'progress'
-    // available reporters: https://npmjs.org/browse/keyword/karma-reporter
+    // available reporters: https://www.npmjs.com/search?q=keywords:karma-reporter
     reporters: ['progress'],
 
 
@@ -56,8 +53,8 @@ module.exports = function(config) {
 
 
     // start these browsers
-    // available browser launchers: https://npmjs.org/browse/keyword/karma-launcher
-    browsers: ['Chrome', 'Firefox'],
+    // available browser launchers: https://www.npmjs.com/search?q=keywords:karma-launcher
+    browsers: ['Chrome'],
 
 
     // Continuous Integration mode
@@ -65,7 +62,7 @@ module.exports = function(config) {
     singleRun: false,
 
     // Concurrency level
-    // how many browser should be started simultaneous
+    // how many browser instances should be started simultaneously
     concurrency: Infinity
   })
 }
